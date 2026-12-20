@@ -1,0 +1,9 @@
+Archive/
+backup/
+backup_*/
+*.bak
+assets/sheets/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
